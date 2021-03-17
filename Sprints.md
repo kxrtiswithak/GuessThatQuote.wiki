@@ -1,5 +1,3 @@
-# Sprints
-
 ## About
 
 I was tasked the challenge of developing a full stack application using Spring, Thymeleaf and SQL.
