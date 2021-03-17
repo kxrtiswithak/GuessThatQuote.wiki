@@ -17,9 +17,9 @@ Below is a summary of how I broke down and managed my project, adopting Scrum.
 
 ### Planning
 
-I started off by writing down some [requirements](../Requirements), which I then made into user stories, ensuring none were EPICs, which can be found on the [project board](../projects/1). With each user story I made sure to include a Definition of Done and test cases, as well as any dependencies within the labels. 
+I started off by writing down some [requirements](../Requirements), which I then made into user stories, ensuring none were EPICs, which can be found on the [project board](../../projects/1). With each user story I made sure to include a Definition of Done and test cases, as well as any dependencies within the labels. 
 
-Take [US0004](../issues/4) for example: if I was having any difficulty discerning what it would take to achieve this, the DoD clarifies that I should not be seeing standard readable strings in the database for passwords. The test cases also elaborate that the passwords should match encoded plain text, verifying that the user can still login. The label [`US0003`](../issues/3) can also be seen, meaning that I have to make the `users` table before encrypting the password.
+Take [US0004](../../issues/4) for example: if I was having any difficulty discerning what it would take to achieve this, the DoD clarifies that I should not be seeing standard readable strings in the database for passwords. The test cases also elaborate that the passwords should match encoded plain text, verifying that the user can still login. The label [`US0003`](../../issues/3) can also be seen, meaning that I have to make the `users` table before encrypting the password.
 
 ### Review
 
@@ -28,6 +28,10 @@ For this project, I acted as both the developer and product owner. After running
 ## Sprint 1
 
 ### Planning
+
+I decided to start with the data, since I would regard this project as data-driven, thus the data being the foundations, building from the ground up. I added all database related user stories (`US0001-9`) to the sprint backlog, adding them all to the [Database milestone](../../milestone/1), so that I could easily track my progress.
+
+I added branch protection rules to `master`, so that changes could only merged using pull requests, thus adding a layer of review. Although this mechanic is generally used in group projects and this was individual, I felt this measure acted as a safety net and prevented mistakes from having devastating ramifications. Changes would be pushed and tested in `dev` before merging with `master`, ensuring all changes were production ready.
 
 ### Execution
 
