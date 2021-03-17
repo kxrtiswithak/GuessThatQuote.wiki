@@ -1,0 +1,11 @@
+- database containing quotes, credentials, guess history
+   - quotes table - quote_id, quote, author_id
+   - authors table - author_id, forename, surname
+   - credentials table - user_id, login, password, is_admin, forename, surname
+   - guess history table - user_id, quote_id, guesses, correct_guesses
+- database initially populated
+- login to system
+- register new user from login page
+- two different roles - admin and user
+   - user can guess quotes, change password, name, see personal and overall guess accuracy once guessed and guess history
+   - admin can delete, edit and add quotes and author names, as well as user privileges
