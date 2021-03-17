@@ -17,9 +17,9 @@ Below is a summary of how I broke down and managed my project, adopting Scrum.
 
 ### Planning
 
-I started off by writing down some requirements, which I then made into user stories, ensuring none were EPICs, which can be found on the [project board](../projects/1). With each user story I made sure to include a Definition of Done and test cases, as well as any dependencies within the labels. 
+I started off by writing down some [requirements](../Requirements), which I then made into user stories, ensuring none were EPICs, which can be found on the [project board](../projects/1). With each user story I made sure to include a Definition of Done and test cases, as well as any dependencies within the labels. 
 
-Take [US0004](../issues/4) for example: if I was having any difficulty discerning what it would take to achieve this, the DoD clarifies that I should not be seeing standard readable strings in the database for passwords. The test cases also elaborate that the passwords should match encoded plain text, verifying that the user can still login. The label `US0003` can also be seen, meaning that I have to make the `users` table before encrypting the password.
+Take [US0004](../issues/4) for example: if I was having any difficulty discerning what it would take to achieve this, the DoD clarifies that I should not be seeing standard readable strings in the database for passwords. The test cases also elaborate that the passwords should match encoded plain text, verifying that the user can still login. The label [`US0003`](../issues/3) can also be seen, meaning that I have to make the `users` table before encrypting the password.
 
 ### Review
 
