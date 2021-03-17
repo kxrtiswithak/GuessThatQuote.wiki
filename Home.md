@@ -1,4 +1,4 @@
 # Guess That Quote
 
-- Sprints
+- [Sprints](../Sprints)
 
